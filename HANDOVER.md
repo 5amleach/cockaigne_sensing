@@ -1,6 +1,6 @@
 # Handover, 12 November 2026
 
-Written by Claude (Fable) at the end of a working session with Sam, so that any agent or person starting cold can pick up. Everything built is on the `actions-design` branch and pushed. This file lists what is still open. Delete an item when it is done, and delete the file when it is empty.
+Written by Claude (Fable) at the end of a working session with Sam, so that any agent or person starting cold can pick up. Everything built is on the `actions-design` branch and pushed. (Since 3 Dec 2026 the show code is on `main`; see RUNBOOK.md, "Which code runs".) This file lists what is still open. Delete an item when it is done, and delete the file when it is empty.
 
 ## Where things stand
 

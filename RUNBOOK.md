@@ -18,6 +18,12 @@ A fourth process joins these once a model has been chosen and `actions.live` is 
 
 Stopping anything: Ctrl-C in its terminal. Starting order barely matters — the controller retries Resolume's clip list at start-up and the bus every five seconds — but the comfortable order is Resolume, then sensing, then the controller.
 
+## Which code runs, and its versions
+
+The show code is on `main`. The render PC's clone (`C:\cockaigne repo\cockaigne_sensing`) stays checked out on `main`, and START runs whatever is checked out there. To bring the PC up to date: `git pull` in that folder.
+
+Each state that was tested or shown to people has a dated tag, `YYYY-MM-DD-name`, listed under Tags on GitHub. To run an earlier state, `git checkout <tag>`; to come back, `git switch main`. Tag a new state after it has run on the wall: `git tag 2027-02-26-opening` then `git push origin 2027-02-26-opening`.
+
 ## Desk rehearsal, no cameras and no Resolume
 
 ```
